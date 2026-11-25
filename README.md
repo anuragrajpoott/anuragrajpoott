@@ -1,8 +1,8 @@
 # Hi, I'm Anurag Rajpoot 👋
 
-**Full Stack SDE Intern at MyDukan** · Indore, India · Open to full-time SDE roles
+**Full Stack SDE Intern at MyDukan** · Bengaluru, India · Open to full-time SDE roles
 
-I build web apps end to end with React, TypeScript, Node.js and PostgreSQL. Right now I work on a retail platform: returns management, staff and franchise modules, and a storefront with its admin dashboard.
+I build web apps end to end with React, TypeScript, Node.js and PostgreSQL. Right now I work on a retail platform used by 500+ shops, where I've shipped 50+ REST APIs across 15+ modules: returns management, staff and franchise modules, and a storefront with its admin dashboard.
 
 [Portfolio](https://portfolio-chi-sage-56.vercel.app) · [LinkedIn](https://www.linkedin.com/in/anuragrajpoott) · [LeetCode](https://leetcode.com/u/anuragrajpoott) · [Email](mailto:anuragrajpoot2468@gmail.com)
 
