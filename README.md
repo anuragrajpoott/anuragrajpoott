@@ -23,6 +23,6 @@ I build web apps end to end with React, TypeScript, Node.js and PostgreSQL. Righ
 
 ## More
 
-- LeetCode contest rating 1750, 500+ problems solved in C++
+- LeetCode peak contest rating 1674 (top 18%), 475+ problems solved in C++
 - Finalist, Smart India Hackathon 2025
 - B.E. in Electronics and Instrumentation, IET DAVV Indore (2026)
