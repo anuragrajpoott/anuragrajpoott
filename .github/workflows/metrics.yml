@@ -1,21 +1,39 @@
-name: Metrics
+name: Profile metrics
+
+
 on:
   schedule:
-    - cron: "30 0 * * *"
+    - cron: "0 2 * * *"
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   metrics:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: Isometric contributions calendar
+      - name: Render metrics.svg
         uses: lowlighter/metrics@latest
         with:
-          filename: metrics.isocalendar.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           user: anuragrajpoott
-          base: ""
+          filename: metrics.svg
+          template: classic
+          base: header, activity, community, repositories, metadata
           config_timezone: Asia/Kolkata
+
+          plugin_languages: yes
+          plugin_languages_details: percentage
+          plugin_languages_limit: 8
+
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
+
+          plugin_habits: yes
+          plugin_habits_charts: yes
+          plugin_habits_facts: yes
+
+          plugin_achievements: yes
+          plugin_achievements_display: compact
