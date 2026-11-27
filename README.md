@@ -2,12 +2,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0891b2,100:10b981&height=200&section=header&text=Anurag%20Dangi&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20Backend%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" alt="Anurag Dangi, Full-Stack and Backend Engineer" width="100%" />
 
-<a href="https://portfolio-chi-sage-56.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+scalable+APIs+and+full-stack+systems;Software+Engineer+Intern+%40+MyDukan;SIH+2025+National+Finalist;LeetCode+1674+%C2%B7+475%2B+problems+in+C%2B%2B" alt="Building scalable APIs and full-stack systems" /></a>
+<h3>Node.js · TypeScript · React · PostgreSQL · C++</h3>
+
+<a href="https://portfolio-chi-sage-56.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+scalable+APIs+and+full-stack+systems;Software+Engineer+Intern+%40+MyDukan;SIH+2025+National+Finalist;LeetCode+1674+%C2%B7+475%2B+problems+in+C%2B%2B;950%2B+GitHub+contributions+this+year" alt="Building scalable APIs and full-stack systems" /></a>
 
 <p>
   <a href="https://portfolio-chi-sage-56.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/anuragrajpoott"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/anuragrajpoott"><img src="https://img.shields.io/badge/LeetCode-1674-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/u/anuragrajpoott"><img src="https://img.shields.io/badge/LeetCode-1674_(475%2B)-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="mailto:anuragrajpoot2468@gmail.com"><img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://portfolio-chi-sage-56.vercel.app/Anurag_Dangi_SDE_Resume.pdf"><img src="https://img.shields.io/badge/Resume-6366F1?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
 </p>
@@ -20,11 +22,11 @@
 
 I build web apps end to end, with most of my time spent on the backend: REST APIs, relational and document databases, and role-based access control. I'm currently a Software Engineer Intern at **MyDukan** in Bengaluru, working on a retail platform used by 500+ shops.
 
-- 🎓 **B.E. in Electronics and Instrumentation**, Institute of Engineering and Technology, DAVV Indore (2022 – 2026)
-- 🧩 **475+ DSA problems in C++**, LeetCode contest rating **1674** (top 18%)
-- 🏆 **Smart India Hackathon 2025** National Finalist
-- 🏀 Captain of the **Madhya Pradesh State Basketball Team** and Head of Events at **Pratyaksh Drama Society**
-- 📫 Reach me at **anuragrajpoot2468@gmail.com**
+- 🎓 **Education:** B.E. in Electronics and Instrumentation, Institute of Engineering and Technology, DAVV Indore (Sept 2022 – May 2026)
+- 🎯 **Core focus:** high-throughput REST APIs, relational and document databases, role-based access control (RBAC), React/TypeScript workflows and clean system architecture
+- 📘 **Core coursework:** Data Structures & Algorithms, Database Management Systems, Computer Networks, Object-Oriented Programming, Operating Systems
+- 🏀 **Beyond code:** Captain of the Madhya Pradesh State Basketball Team and Head of Events at Pratyaksh Drama Society
+- 📫 **Reach me:** anuragrajpoot2468@gmail.com
 
 ## Experience
 
@@ -110,15 +112,43 @@ I build web apps end to end, with most of my time spent on the backend: REST API
 
 | Area | Tools |
 | :--- | :--- |
-| **Languages** | C++ · JavaScript · TypeScript · Python · SQL |
+| **Languages** | C++ · JavaScript · TypeScript · Python · SQL · HTML5 · CSS3 |
 | **Frontend** | React · Next.js · Redux Toolkit · Tailwind CSS |
-| **Backend** | Node.js · Express.js · REST APIs · JWT · RBAC · Zod |
+| **Backend** | Node.js · Express.js · Zod |
 | **Databases** | PostgreSQL · MongoDB |
-| **Tools & Cloud** | Git · GitHub Actions · Docker · Postman · Cloudinary · Vercel · Render |
+| **Tools & Cloud** | Git · GitHub Actions · Docker · Postman · Cloudinary · OpenRouter · Vercel · Render |
+| **Architecture & Concepts** | REST APIs · MVC Architecture · JWT Authentication · RBAC |
+
+## Achievements & Highlights
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧩 Competitive Programming</h3>
+      <p>Solved <b>475+ problems in C++</b> with a LeetCode contest rating of <b>1674</b> (top 18%).</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏆 National Hackathon Finalist</h3>
+      <p><b>National Finalist</b> at <b>Smart India Hackathon 2025</b>.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📈 Consistent Builder</h3>
+      <p><b>950+ GitHub contributions</b> over the past year across production and personal builds.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏀 Sports & Leadership</h3>
+      <p><b>Captain</b> of the Madhya Pradesh State Basketball Team and <b>Head of Events</b> at Pratyaksh Drama Society.</p>
+    </td>
+  </tr>
+</table>
 
 ## GitHub & LeetCode
 
 <div align="center">
+
+<img src="./metrics.isocalendar.svg" alt="Contributions calendar for the past year" width="620" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=anuragrajpoott&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuragrajpoott&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages" />
