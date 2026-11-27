@@ -53,7 +53,7 @@ offline    Captain, MP State Basketball Team
 <h3 align="center">GitHub metrics</h3>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anuragrajpoott&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=2f80ed&icon_color=2da44e&text_color=8b949e" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anuragrajpoott&show_icons=true&hide_border=true&bg_color=00000000&title_color=2f80ed&icon_color=2da44e&text_color=8b949e" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuragrajpoott&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=2f80ed&text_color=8b949e" alt="Most used languages" />
 </p>
 
