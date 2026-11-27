@@ -34,7 +34,8 @@ offline    Captain, MP State Basketball Team
   <img src="https://skillicons.dev/icons?i=cpp,js,ts,py,html,css,react,nextjs,redux,nodejs,express,tailwind,postgres,mongodb,docker,git,githubactions,postman,vercel&perline=9" alt="C++, JavaScript, TypeScript, Python, HTML, CSS, React, Next.js, Redux, Node.js, Express, Tailwind CSS, PostgreSQL, MongoDB, Docker, Git, GitHub Actions, Postman, Vercel" />
 </p>
 
-| Area | Tools || :--- | :--- |
+| Area | Tools |
+| :--- | :--- |
 | **Languages** | C++ · JavaScript · TypeScript · Python · SQL · HTML5 · CSS3 |
 | **Frontend** | React · Next.js · Redux Toolkit · Tailwind CSS |
 | **Backend** | Node.js · Express.js · Zod |
