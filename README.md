@@ -79,7 +79,10 @@ offline    Captain, MP State Basketball Team
 </p>
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=anuragrajpoott&no-frame=true&no-bg=true&row=1&column=6&margin-w=8" alt="GitHub trophies" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=anuragrajpoott&no-frame=true&no-bg=true&row=1&column=6&margin-w=8&theme=darkhub" />
+    <img src="https://github-trophies.vercel.app/?username=anuragrajpoott&no-frame=true&no-bg=true&row=1&column=6&margin-w=8&theme=flat" alt="GitHub trophies" />
+  </picture>
 </p>
 
 <h3 align="center">Achievements</h3>
