@@ -9,29 +9,7 @@ jobs:
   metrics:
     runs-on: ubuntu-latest
     steps:
-      - name: Overview
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: anuragrajpoott
-          base: header, activity, community, repositories
-          config_timezone: Asia/Kolkata
-      - name: Habits and languages
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.habits.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: anuragrajpoott
-          base: ""
-          config_timezone: Asia/Kolkata
-          plugin_habits: yes
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
-          plugin_habits_days: 14
-          plugin_languages: yes
-          plugin_languages_limit: 8
-      - name: Isometric calendar
+      - name: Isometric contributions calendar
         uses: lowlighter/metrics@latest
         with:
           filename: metrics.isocalendar.svg
