@@ -1,142 +1,150 @@
 <div align="center">
 
-# Anurag Dangi
-**Full-Stack & Backend Engineer** · Node.js · TypeScript · React · PostgreSQL
+# Hi, I'm Anurag Dangi 👋
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-chi-sage-56.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/anuragrajpoott)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/anuragrajpoott)
-[![LeetCode](https://img.shields.io/badge/LeetCode_1674-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/anuragrajpoott)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anuragrajpoot2468@gmail.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Software+Engineer+Intern+%40+MyDukan;React+%7C+TypeScript+%7C+Node.js+%7C+PostgreSQL;Smart+India+Hackathon+2025+National+Finalist)](https://github.com/anuragrajpoott)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-chi-sage-56.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anuragrajpoott)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/anuragrajpoott)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuragrajpoot2468@gmail.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=anuragrajpoott&color=2f81f7&style=flat-square&label=Profile+views)
 
 </div>
 
 ---
 
-## About
+## 🚀 About Me
 
 ```console
 anurag@github:~$ whoami
-Anurag Dangi
+Anurag Dangi, Full Stack Developer
 
 anurag@github:~$ cat about.txt
-role       : Software Engineer Intern @ MyDukan, Bengaluru
-previously : Software Engineer Intern @ Ideal Minds, Indore
-education  : B.E. Electronics & Instrumentation, IET DAVV Indore
-             Sept 2022 - May 2026
-stack      : Node.js, Express.js, PostgreSQL, MongoDB,
-             React, Next.js, TypeScript
-dsa        : 475+ problems in C++, peak LeetCode rating 1674 (top 18%)
-beyond     : SIH 2025 National Finalist
-             MP State Basketball Captain
-             Head of Events @ Pratyaksh Drama Society
+role       : Software Engineer Intern @ MyDukan, Bangalore
+building   : Retail and corporate ERP used by 500+ shops
+stack      : React, TypeScript, Node.js, PostgreSQL
+education  : B.E. Electronics and Instrumentation
+             IET DAVV, Indore (2022 - 2026)
+dsa        : 475+ problems in C++, LeetCode rating 1674 (top 18%)
+hackathon  : Smart India Hackathon 2025 National Finalist
+off_screen : Captain, Madhya Pradesh State Basketball Team
 
 anurag@github:~$ echo $FOCUS
-Scalable backend systems, clean full-stack web apps,
-practical AI-powered workflows
+Building things real businesses run on
 
 anurag@github:~$ █
 ```
 
 ---
 
-## Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `C++` · `JavaScript` · `TypeScript` · `Python` · `SQL` · `HTML5` · `CSS3` |
-| **Frontend & UI** | `React.js` · `Next.js` · `Redux Toolkit` · `Tailwind CSS` · `Zod` · `Vite` |
-| **Backend & Auth** | `Node.js` · `Express.js` · `REST APIs` · `MVC Architecture` · `JWT Auth` · `RBAC` |
-| **Databases & Cloud** | `PostgreSQL` · `MongoDB` · `Cloudinary` · `OpenRouter` · `Vercel` · `Render` |
-| **DevOps & Tooling** | `Git` · `GitHub Actions` · `Docker` · `Postman` · `Razorpay` · `Helmet` · `CORS` |
-
----
-
-## Experience
+## 💼 Experience
 
 ### Software Engineer Intern · MyDukan
-`Aug 2026 – Present` · *Bengaluru, Karnataka*
-* Shipped **50+ REST APIs** across **15+ modules** in **Node.js** and **PostgreSQL**, scaling retail operations for **500+ shops**.
-* Engineered a **6-stage returns workflow** (RMA to resolution) in **React** and **TypeScript**, cutting turnaround time by **40%**.
-* Built **5 management modules** (RBAC, branches, attendance, leave, payroll), speeding up onboarding by **60%**.
+*Aug 2026 – Present · Bangalore*
+
+- Developed **50+ REST APIs** across 15+ modules for a retail and corporate ERP used by 500+ shops
+- Built a **6-stage RMA workflow** in React and TypeScript, cutting turnaround by about 40%
+- Built 5+ management modules (RBAC, branches, attendance, leave, payroll), speeding onboarding by 60%
 
 ### Software Engineer Intern · Ideal Minds
-`June 2025 – Aug 2025` · *Indore, Madhya Pradesh*
-* Built **15+ REST APIs** in **Node.js** and **Express.js** for the **Steppi** fitness platform, reducing API latency by **30%**.
-* Created **10+ reusable React components** across **12+ screens**, cutting frontend development time by **25%**.
-* Integrated APIs with React and ran **100% end-to-end testing** before sprint releases, achieving **zero critical bugs**.
+*Jun 2025 – Aug 2025 · Indore*
+
+- Built **15+ REST APIs** in Node.js and Express.js for a fitness platform, reducing API latency by about 25%
+- Created 10+ reusable React components across 15+ screens, cutting development time by about 25%
+- Integrated APIs with React and tested all user flows end to end before each sprint release
 
 ---
 
-## Projects
+## 🛠️ Tech Stack
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📚 Learning Management System (StudyNotion)</h3>
-      <p>EdTech platform for course publishing, media streaming, and payments.</p>
-      <ul>
-        <li>Architected with <b>25+ REST APIs</b> and integrated <b>Razorpay</b> for seamless course enrollment and payments.</li>
-        <li>Implemented Student, Instructor, and Admin roles with <b>JWT</b> auth and <b>OTP</b> verification, securing <b>100%</b> of routes.</li>
-      </ul>
-      <p><code>React.js</code> <code>Redux Toolkit</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code> <code>JWT</code> <code>Razorpay</code> <code>Cloudinary</code></p>
-      <p>
-        <a href="https://study-notion-ten-mu.vercel.app"><b>Live Demo</b></a> ·
-        <a href="https://github.com/anuragrajpoott/study_notion"><b>GitHub Repo</b></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔍 AI News Credibility Analyzer</h3>
-      <p>LLM-powered claim-verification app returning credibility verdicts, confidence scores, and flags.</p>
-      <ul>
-        <li>Evaluates articles and claims with an LLM to return verdicts, confidence scores, and warning flags in <b>~3 seconds</b>.</li>
-        <li>Hardened APIs with rate limiting, <b>Helmet</b>, <b>CORS</b>, and schema validation, blocking <b>100%</b> of malformed requests.</li>
-      </ul>
-      <p><code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Node.js</code> <code>Express.js</code> <code>OpenRouter</code> <code>Vercel</code> <code>Render</code></p>
-      <p>
-        <a href="https://ai-news-credibility-analyzer.vercel.app"><b>Live Demo</b></a> ·
-        <a href="https://github.com/anuragrajpoott/ai_news_credibility_analyzer"><b>GitHub Repo</b></a>
-      </p>
-    </td>
-  </tr>
-</table>
+**Languages**
 
-<details>
-<summary><b>More Projects & Mini Builds</b></summary>
-<br />
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-* **[GrowEasy AI CSV Importer](https://github.com/anuragrajpoott/groweasy_ai_csv_importer)** — Maps messy CSV columns to CRM fields using an LLM with upload preview and row-level import/skip reports ([Live Demo](https://groweasy-ai-csv-importer-red.vercel.app))
-* **[Auth Service](https://github.com/anuragrajpoott/auth)** — Registration, email verification, OTP password reset, and protected routes ([Live Demo](https://auth-weld-psi.vercel.app))
-* **[Blog App](https://github.com/anuragrajpoott/blog)** — Posts, comments, and likes ([Live Demo](https://blog-flame-kappa-20.vercel.app))
-* **[File Upload](https://github.com/anuragrajpoott/file_upload)** — Drag-and-drop uploads with Cloudinary ([Live Demo](https://file-upload-mocha-omega.vercel.app))
-* **[Ecomzy](https://github.com/anuragrajpoott/ecom)** — Shopping cart with Redux Toolkit ([Live Demo](https://ecom-six-blond.vercel.app))
+**Frameworks and Libraries**
 
-</details>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+
+**Databases and Cloud**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
 ---
 
-## Achievements
+## 📌 Featured Projects
 
-| Milestone | Highlight |
-| :--- | :--- |
-| 🧩 **DSA & Competitive Programming** | Solved **475+ problems in C++** with a LeetCode rating of **1674** (top 18%). |
-| 🏆 **Smart India Hackathon 2025** | Selected as a **National Finalist** among competing teams nationwide. |
-| 📈 **Open Source & Consistency** | Logged **950+ GitHub contributions** over the past year across projects. |
-| 🏀 **Leadership & Sports** | **Captain** of the **Madhya Pradesh State Basketball Team** · **Head of Events** at **Pratyaksh Drama Society**. |
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **Learning Management System** | EdTech platform with 25+ REST APIs for course publishing, video streaming and Razorpay payments. Student, Instructor and Admin roles with JWT auth and OTP verification. | React, Redux Toolkit, Node.js, Express.js, MongoDB, Razorpay, Cloudinary | [Live](https://study-notion-ten-mu.vercel.app/) · [Code](https://github.com/anuragrajpoott/study_notion) |
+| **AI News Credibility Analyzer** | LLM claim-verification app that returns a credibility verdict, confidence score and flags in about 3 seconds. APIs secured with rate limiting, Helmet, CORS and schema validation. | React, Vite, Tailwind CSS, Node.js, Express.js, OpenRouter | [Live](https://ai-news-credibility-analyzer.vercel.app/) · [Code](https://github.com/anuragrajpoott/ai_news_credibility_analyzer) |
 
 ---
 
-## GitHub Metrics
+## 📊 GitHub Stats
 
-<p align="center">
-  <img height="130" src="https://github-readme-stats.vercel.app/api?username=anuragrajpoott&show_icons=true&hide_rank=true&hide=stars,issues,contribs&hide_border=true&bg_color=00000000&title_color=0A66C2&icon_color=EAB308&text_color=8b949e" alt="GitHub stats" />
-  <img height="130" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuragrajpoott&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=0A66C2&text_color=8b949e" alt="Most used languages" />
-</p>
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=anuragrajpoott&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuragrajpoott&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=anuragrajpoott&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://leetcard.jacoblin.cool/anuragrajpoott?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
 
 <!-- snake SVGs are generated by .github/workflows/snake.yml (Platane/snk) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anuragrajpoott/anuragrajpoott/output/github-contribution-grid-snake-dark.svg" />
-    <img width="640" src="https://raw.githubusercontent.com/anuragrajpoott/anuragrajpoott/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anuragrajpoott/anuragrajpoott/output/github-contribution-grid-snake-dark.svg" />
+  <img width="640" src="https://raw.githubusercontent.com/anuragrajpoott/anuragrajpoott/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+</picture>
+
+</div>
+
+---
+
+## 🏅 Achievements
+
+- 🥇 **Smart India Hackathon 2025**: National Finalist
+- 💡 **LeetCode**: 475+ problems solved, rating 1674 (top 18%)
+- 🌱 **Open Source**: 950+ GitHub contributions in the past year
+- 🎭 **Leadership**: Head of Events, Pratyaksh Drama Society
+
+---
+
+## ⚡ Beyond Code
+
+- 🏀 I captain the Madhya Pradesh State Basketball Team
+- 🎬 I ran events for my college drama society
+- 🎯 Current goal: get deeper into system design and backend at scale
+
+---
+
+<div align="center">
+
+*"First, solve the problem. Then, write the code."* – John Johnson
+
+**Open to SDE roles. The fastest way to reach me is [LinkedIn](https://linkedin.com/in/anuragrajpoott).**
+
+</div>
