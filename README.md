@@ -101,6 +101,18 @@ anurag@github:~$ █
 | **Learning Management System** | EdTech platform with 25+ REST APIs for course publishing, video streaming and Razorpay payments. Student, Instructor and Admin roles with JWT auth and OTP verification. | React, Redux Toolkit, Node.js, Express.js, MongoDB, Razorpay, Cloudinary | [Live](https://study-notion-ten-mu.vercel.app/) · [Code](https://github.com/anuragrajpoott/study_notion) |
 | **AI News Credibility Analyzer** | LLM claim-verification app that returns a credibility verdict, confidence score and flags in about 3 seconds. APIs secured with rate limiting, Helmet, CORS and schema validation. | React, Vite, Tailwind CSS, Node.js, Express.js, OpenRouter | [Live](https://ai-news-credibility-analyzer.vercel.app/) · [Code](https://github.com/anuragrajpoott/ai_news_credibility_analyzer) |
 
+<details>
+<summary><b>More Projects</b></summary>
+<br />
+
+- **[GrowEasy AI CSV Importer](https://github.com/anuragrajpoott/groweasy_ai_csv_importer)**: maps messy CSV columns to CRM fields using an LLM, with upload preview and a report of imported and skipped rows ([Live](https://groweasy-ai-csv-importer-red.vercel.app))
+- **[Auth Service](https://github.com/anuragrajpoott/auth)**: registration, email verification, OTP password reset and protected routes ([Live](https://auth-weld-psi.vercel.app))
+- **[Blog App](https://github.com/anuragrajpoott/blog)**: posts, comments and likes ([Live](https://blog-flame-kappa-20.vercel.app))
+- **[File Upload](https://github.com/anuragrajpoott/file_upload)**: drag-and-drop uploads with Cloudinary ([Live](https://file-upload-mocha-omega.vercel.app))
+- **[Ecomzy](https://github.com/anuragrajpoott/ecom)**: shopping cart with Redux Toolkit ([Live](https://ecom-six-blond.vercel.app))
+
+</details>
+
 ---
 
 ## 📊 GitHub Stats
