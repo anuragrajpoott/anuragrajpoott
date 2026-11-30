@@ -1,7 +1,7 @@
 <div align="center">
 
 # Anurag Dangi
-**Full-Stack & Backend Engineer** · Node.js · TypeScript · React · PostgreSQL[cite: 1]
+**Full-Stack & Backend Engineer** · Node.js · TypeScript · React · PostgreSQL
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-chi-sage-56.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/anuragrajpoott)
@@ -15,15 +15,28 @@
 
 ## About
 
-> Building scalable backend systems, clean full-stack web apps, and practical AI-powered workflows.
+```console
+anurag@github:~$ whoami
+Anurag Dangi
 
-| Field | Details |
-| :--- | :--- |
-| **Current Role** | Software Engineer Intern @ **MyDukan** (Bengaluru) · *Previously @ **Ideal Minds*** |
-| **Education** | B.E. in Electronics & Instrumentation · **IET DAVV, Indore** (Sept 2022 – May 2026) |
-| **Core Stack** | **Node.js**, **Express.js**, **PostgreSQL**, **MongoDB**, **React**, **Next.js**, **TypeScript** |
-| **DSA & CP** | **475+ problems** solved in C++ · Peak LeetCode rating **1674** (Top 18%) |
-| **Beyond Code** | **SIH 2025 National Finalist** · **MP State Basketball Captain** · **Head of Events @ Pratyaksh Drama Society**[cite: 1]
+anurag@github:~$ cat about.txt
+role       : Software Engineer Intern @ MyDukan, Bengaluru
+previously : Software Engineer Intern @ Ideal Minds, Indore
+education  : B.E. Electronics & Instrumentation, IET DAVV Indore
+             Sept 2022 - May 2026
+stack      : Node.js, Express.js, PostgreSQL, MongoDB,
+             React, Next.js, TypeScript
+dsa        : 475+ problems in C++, peak LeetCode rating 1674 (top 18%)
+beyond     : SIH 2025 National Finalist
+             MP State Basketball Captain
+             Head of Events @ Pratyaksh Drama Society
+
+anurag@github:~$ echo $FOCUS
+Scalable backend systems, clean full-stack web apps,
+practical AI-powered workflows
+
+anurag@github:~$ █
+```
 
 ---
 
@@ -35,7 +48,7 @@
 | **Frontend & UI** | `React.js` · `Next.js` · `Redux Toolkit` · `Tailwind CSS` · `Zod` · `Vite` |
 | **Backend & Auth** | `Node.js` · `Express.js` · `REST APIs` · `MVC Architecture` · `JWT Auth` · `RBAC` |
 | **Databases & Cloud** | `PostgreSQL` · `MongoDB` · `Cloudinary` · `OpenRouter` · `Vercel` · `Render` |
-| **DevOps & Tooling** | `Git` · `GitHub Actions` · `Docker` · `Postman` · `Razorpay` · `Helmet` · `CORS`[cite: 1]
+| **DevOps & Tooling** | `Git` · `GitHub Actions` · `Docker` · `Postman` · `Razorpay` · `Helmet` · `CORS` |
 
 ---
 
@@ -51,7 +64,7 @@
 `June 2025 – Aug 2025` · *Indore, Madhya Pradesh*
 * Built **15+ REST APIs** in **Node.js** and **Express.js** for the **Steppi** fitness platform, reducing API latency by **30%**.
 * Created **10+ reusable React components** across **12+ screens**, cutting frontend development time by **25%**.
-* Integrated APIs with React and ran **100% end-to-end testing** before sprint releases, achieving **zero critical bugs**[cite: 1].
+* Integrated APIs with React and ran **100% end-to-end testing** before sprint releases, achieving **zero critical bugs**.
 
 ---
 
@@ -109,7 +122,7 @@
 | 🧩 **DSA & Competitive Programming** | Solved **475+ problems in C++** with a LeetCode rating of **1674** (top 18%). |
 | 🏆 **Smart India Hackathon 2025** | Selected as a **National Finalist** among competing teams nationwide. |
 | 📈 **Open Source & Consistency** | Logged **950+ GitHub contributions** over the past year across projects. |
-| 🏀 **Leadership & Sports** | **Captain** of the **Madhya Pradesh State Basketball Team** · **Head of Events** at **Pratyaksh Drama Society**[cite: 1]. |
+| 🏀 **Leadership & Sports** | **Captain** of the **Madhya Pradesh State Basketball Team** · **Head of Events** at **Pratyaksh Drama Society**. |
 
 ---
 
