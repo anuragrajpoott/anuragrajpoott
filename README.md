@@ -15,7 +15,7 @@
 
 ```console
 anurag@github:~$ whoami
-Anurag Dangi, Full Stack Developer
+Anurag Dangi, Full Stack Software Developer
 
 anurag@github:~$ cat about.txt
 role       : Software Engineer Intern @ MyDukan, Bangalore
@@ -24,8 +24,8 @@ stack      : React, TypeScript, Node.js, PostgreSQL
 education  : B.E. Electronics and Instrumentation
              IET DAVV, Indore (2022 - 2026)
 dsa        : 475+ problems in C++, LeetCode rating 1674 (top 18%)
-hackathon  : Smart India Hackathon 2025 National Finalist
-off_screen : Captain, Madhya Pradesh State Basketball Team
+hackathon  : Smart India Hackathon 2025 Finalist
+off_screen : Basketball state team captain; Act team lead;  
 
 anurag@github:~$ echo $FOCUS
 Building things real businesses run on
