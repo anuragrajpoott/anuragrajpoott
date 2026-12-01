@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Anurag Dangi 👋
+# Hi, I'm Anurag 👋
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-chi-sage-56.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anuragrajpoott)
@@ -15,7 +15,7 @@
 
 ```console
 anurag@github:~$ whoami
-Anurag Dangi, Full Stack Software Developer
+Full Stack Software Developer
 
 anurag@github:~$ cat about.txt
 role       : Software Engineer Intern @ MyDukan, Bangalore
